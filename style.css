@@ -1,0 +1,363 @@
+:root {
+  --black: #0f0d0b;
+  --gold: #d89a2b;
+  --light-gold: #f2b94b;
+  --ivory: #f7f1e6;
+  --stone: #6e5a45;
+  --brown: #22140b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--ivory);
+  background: var(--black);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 7%;
+  background: rgba(15, 13, 11, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(216, 154, 43, 0.25);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.brand span {
+  display: block;
+  color: var(--ivory);
+  font-size: 12px;
+  letter-spacing: 5px;
+}
+
+.brand-mark {
+  border: 1px solid var(--gold);
+  padding: 8px;
+  border-radius: 50%;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  background:
+    linear-gradient(90deg, rgba(15,13,11,0.95), rgba(15,13,11,0.4)),
+    url("assets/images/hero-fort.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 120px 7% 70px;
+}
+
+.hero-content {
+  max-width: 680px;
+  position: relative;
+}
+
+.arch {
+  color: var(--gold);
+  font-size: 70px;
+  line-height: 1;
+}
+
+.eyebrow {
+  color: var(--light-gold);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  margin: 0;
+}
+
+h1 {
+  color: var(--gold);
+  font-size: clamp(54px, 9vw, 120px);
+  line-height: 0.92;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(34px, 5vw, 58px);
+  color: var(--gold);
+}
+
+h3 {
+  color: var(--light-gold);
+  font-size: 26px;
+}
+
+.tagline {
+  font-size: 22px;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.hero-text {
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #eee2cf;
+}
+
+.hero-buttons, .footer-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 999px;
+  font-weight: bold;
+  transition: 0.25s ease;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, var(--gold), var(--light-gold));
+  color: #1b1208;
+}
+
+.btn.secondary {
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.btn.ghost {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.feature-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid rgba(216,154,43,0.4);
+  border-bottom: 1px solid rgba(216,154,43,0.4);
+  background: #130f0b;
+}
+
+.feature-strip div {
+  padding: 22px;
+  text-align: center;
+  border-right: 1px solid rgba(216,154,43,0.25);
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.section {
+  padding: 90px 7%;
+}
+
+.section-title {
+  max-width: 760px;
+  margin-bottom: 40px;
+}
+
+.section-title p, .card p, .view-section p, .payment-section p {
+  color: #ddcfba;
+  line-height: 1.7;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 28px;
+}
+
+.card {
+  background: #17120d;
+  border: 1px solid rgba(216,154,43,0.25);
+  border-radius: 22px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 28px;
+}
+
+.card ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding-left: 18px;
+}
+
+.dark-card {
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.view-section {
+  padding: 140px 7%;
+  background:
+    linear-gradient(90deg, rgba(15,13,11,0.95), rgba(15,13,11,0.35)),
+    url("assets/images/fort-view.jpg") center/cover no-repeat;
+}
+
+.view-section div {
+  max-width: 660px;
+}
+
+.ota-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.ota-card {
+  padding: 32px;
+  border: 1px solid rgba(216,154,43,0.4);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #19110b, #0e0b08);
+  text-align: center;
+}
+
+.ota-card strong {
+  display: block;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.enquiry-section {
+  background: #130f0b;
+}
+
+.enquiry-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 900px;
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+  width: 100%;
+  padding: 16px;
+  background: #0f0d0b;
+  border: 1px solid rgba(216,154,43,0.35);
+  border-radius: 12px;
+  color: var(--ivory);
+  font-size: 16px;
+}
+
+.enquiry-form textarea {
+  grid-column: span 2;
+  min-height: 120px;
+}
+
+.enquiry-form button {
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.payment-section {
+  padding: 70px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: linear-gradient(135deg, #231408, #0f0d0b);
+  border-top: 1px solid rgba(216,154,43,0.3);
+  border-bottom: 1px solid rgba(216,154,43,0.3);
+}
+
+.footer {
+  padding: 60px 7%;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  background: #070605;
+}
+
+.footer-actions a {
+  padding: 12px 18px;
+  border: 1px solid rgba(216,154,43,0.4);
+  border-radius: 999px;
+  color: var(--gold);
+}
+
+@media (max-width: 850px) {
+  .site-header {
+    position: absolute;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .feature-strip,
+  .cards,
+  .ota-grid,
+  .enquiry-form {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-form textarea {
+    grid-column: span 1;
+  }
+
+  .payment-section,
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero {
+    padding-top: 170px;
+  }
+
+  .tagline {
+    letter-spacing: 4px;
+    font-size: 16px;
+  }
+}
